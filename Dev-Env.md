@@ -1,5 +1,10 @@
 ## OS: Ubuntu 20.04
 - [WSL2 사용을 통한 방법 by chcbaram](https://blog.naver.com/chcbaram/222525998696)
+  - WSL2 GUI 앱 실행
+    - X server
+      - [영문 자료](https://medium.com/@japheth.yates/the-complete-wsl2-gui-setup-2582828f4577)
+      - [한글 자료](https://blog.nadekon.net/115)
+    - [Windows 11 + vGPU 지원 GPU 하드웨어 및 드라이버](https://docs.microsoft.com/ko-kr/windows/wsl/tutorials/gui-apps)
 
 ## Framework: ROS2 Foxy
 - [공식 설치 방법](https://docs.ros.org/en/foxy/Installation.html)
