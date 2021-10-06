@@ -2,9 +2,9 @@
 - [WSL2 사용을 통한 방법 by chcbaram](https://blog.naver.com/chcbaram/222525998696)
   - WSL2 GUI 앱 실행
     - X server
-      - [동영상 가이드 - Gazebo + RVIZ 실행까지](https://www.youtube.com/watch?v=DW7l9LHdK5c)
       - [영문 블로그](https://medium.com/@japheth.yates/the-complete-wsl2-gui-setup-2582828f4577)
       - [한글 블로그](https://blog.nadekon.net/115)
+      - [동영상 가이드 - Gazebo + RVIZ 실행](https://www.youtube.com/watch?v=DW7l9LHdK5c)
     - [Windows 11 + vGPU 지원 GPU 하드웨어 및 드라이버](https://docs.microsoft.com/ko-kr/windows/wsl/tutorials/gui-apps)
 
 ## Framework: ROS2 Foxy
