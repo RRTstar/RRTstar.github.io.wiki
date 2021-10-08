@@ -1,8 +1,11 @@
 ## Programming Style Guide
-- Python: [PEP 8](https://blog.naver.com/opusk/222527551003)
+- Python
+  - Default: [PEP 8](https://blog.naver.com/opusk/222527551003)
+  - ROS의 경우: [ROS python](https://docs.ros.org/en/foxy/Contributing/Code-Style-Language-Versions.html#python) - PEP 8을 따르지만 몇가지를 탄력적 허용/변경
 - C++
   - Default: [Google c++](https://google.github.io/styleguide/cppguide.html)
-  - ROS의 경우: [ROS c++](http://wiki.ros.org/CppStyleGuide)
+  - ROS의 경우: [ROS c++](http://wiki.ros.org/CppStyleGuide) - Google 가이드를 따르지만, 몇가지를 탄력적 허용/변경
+    - [Foxy version](https://docs.ros.org/en/foxy/Contributing/Code-Style-Language-Versions.html#id1)
 
 ---
 ## Regular Meeting
