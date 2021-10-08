@@ -10,6 +10,7 @@
 ## Framework: ROS2 Foxy
 - [공식 설치 방법](https://docs.ros.org/en/foxy/Installation.html)
   - binary 방식 추천, but core도 dev하길 원한다면 source 방식
+- [오로카 ROS2 개발 환경 구축](https://cafe.naver.com/openrt/25288)
 
 ## Simulator: [Gazebo](http://gazebosim.org/)
 - [ROS2와 연동할 것이기 때문에 패키지로 설치](http://gazebosim.org/tutorials?tut=ros2_installing&cat=connect_ros)
