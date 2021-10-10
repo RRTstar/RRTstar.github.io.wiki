@@ -14,3 +14,13 @@
 ## Simulator: [Gazebo](http://gazebosim.org/)
 - [ROS2와 연동할 것이기 때문에 패키지로 설치](http://gazebosim.org/tutorials?tut=ros2_installing&cat=connect_ros)
 
+
+
+
+## Appendix
+### Docker
+- [Install docker](https://docs.docker.com/engine/install/ubuntu/)
+- [ROS2 dockerfile](https://hub.docker.com/_/ros)
+  - ros:foxy
+
+
