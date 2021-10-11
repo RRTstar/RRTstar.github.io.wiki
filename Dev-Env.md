@@ -10,6 +10,7 @@
 - [공식 설치 방법](https://docs.ros.org/en/foxy/Installation.html)
   - binary 방식 추천, but core도 dev하길 원한다면 source 방식
   - [Configuration After Install](https://docs.ros.org/en/foxy/Tutorials/Configuring-ROS2-Environment.html)
+  - [Workspace 생성](https://docs.ros.org/en/foxy/Tutorials/Workspace/Creating-A-Workspace.html)
 - [오로카 ROS2 개발 환경 구축](https://cafe.naver.com/openrt/25288)
 
 ## Simulator: [Gazebo](http://gazebosim.org/)
