@@ -17,7 +17,7 @@
   - 해당 주차 Lecture 발표자료에 우리가 작성한 코멘트 내용을 토대로 토의 진행
   - Assignment due date 라면, 관련한 내용 공유/피드백
 - 준비사항
-  - 해당 주차 Lecture 유튜브 시청하기 ([커리큘럼 테이블](https://f1tenth-coursekit.readthedocs.io/en/stable/introduction/syllabus.html))
+  - 해당 주차 Lecture 유튜브 시청하기 ([커리큘럼 테이블](https://docs.google.com/spreadsheets/d/1zhdSJ7C9BEi0zy4Hfndm6W8ME6fbAskNJDyumzDooas/edit?usp=sharing))
     - Google Slide에 공유된 발표자료에 코멘트 남기기(질문/토의할 주제 등)
       - 각 페이지에 해당하는 주제에 대해서만 남길 것
     - 질문이 있으면, 슬랙의 qna 채널 이용하기
