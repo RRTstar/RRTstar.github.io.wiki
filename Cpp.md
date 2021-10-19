@@ -16,6 +16,7 @@
   - [Understanding the build process](https://sites.google.com/site/kmrvikash/home/tutorials/c-tutorials/compiler-assembler-linker-and-loader-a-brief-story)
     - See the diagram and explain the build process.
 
+---
 
 ### Week 2
 - [Video] Youtube (Special thanks to [Cherno](https://www.youtube.com/channel/UCQ-W1KE9EYfdxhL6S4twUNw))
